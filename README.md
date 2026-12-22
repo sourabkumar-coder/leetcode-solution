@@ -37,6 +37,7 @@
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
 | [1952-three-divisors](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1952-three-divisors) |
 ## Enumeration
@@ -176,4 +177,12 @@
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1189-maximum-number-of-balloons) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
