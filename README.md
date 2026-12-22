@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0057-insert-interval) |
@@ -120,6 +121,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0056-merge-intervals) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Quicksort
@@ -134,6 +136,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0015-3sum) |
 | [0344-reverse-string](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0344-reverse-string) |
 | [0986-interval-list-intersections](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0986-interval-list-intersections) |
 ## Sweep Line
