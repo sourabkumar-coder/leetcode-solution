@@ -10,6 +10,7 @@
 | [0053-maximum-subarray](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0057-insert-interval) |
+| [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0001-two-sum) |
+| [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0525-contiguous-array) |
@@ -124,6 +126,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0056-merge-intervals) |
+| [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Quicksort
 |  |
@@ -139,6 +142,7 @@
 | [0005-longest-palindromic-substring](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0015-3sum) |
 | [0344-reverse-string](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0986-interval-list-intersections](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0986-interval-list-intersections) |
 ## Sweep Line
 |  |
@@ -181,6 +185,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0069-sqrtx) |
+| [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 ## Newton's Method
 |  |
 | ------- |
