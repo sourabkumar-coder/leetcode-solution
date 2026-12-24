@@ -43,6 +43,7 @@
 | [0069-sqrtx](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
 | [0367-valid-perfect-square](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0441-arranging-coins) |
 | [1952-three-divisors](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1952-three-divisors) |
 ## Enumeration
 |  |
@@ -192,6 +193,7 @@
 | [0069-sqrtx](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0441-arranging-coins) |
 ## Newton's Method
 |  |
 | ------- |
