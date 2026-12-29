@@ -195,9 +195,14 @@
 | [0162-find-peak-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0441-arranging-coins) |
 ## Newton's Method
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
