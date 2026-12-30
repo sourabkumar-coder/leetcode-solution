@@ -26,6 +26,7 @@
 | [0986-interval-list-intersections](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0986-interval-list-intersections) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Divide and Conquer
 |  |
@@ -134,6 +135,7 @@
 | [0015-3sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0056-merge-intervals) |
 | [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Quicksort
 |  |
@@ -201,6 +203,7 @@
 | [0441-arranging-coins](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0441-arranging-coins) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
 |  |
 | ------- |
