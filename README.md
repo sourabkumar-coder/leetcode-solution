@@ -20,6 +20,7 @@
 | [0724-find-pivot-index](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0986-interval-list-intersections](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0986-interval-list-intersections) |
@@ -199,6 +200,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0441-arranging-coins) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Newton's Method
 |  |
 | ------- |
@@ -207,4 +209,8 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0374-guess-number-higher-or-lower) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
