@@ -27,6 +27,7 @@
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2540-minimum-common-value](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2540-minimum-common-value) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Divide and Conquer
 |  |
@@ -76,6 +77,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1189-maximum-number-of-balloons) |
+| [2540-minimum-common-value](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2540-minimum-common-value) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -153,6 +155,7 @@
 | [0344-reverse-string](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0986-interval-list-intersections](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0986-interval-list-intersections) |
+| [2540-minimum-common-value](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2540-minimum-common-value) |
 ## Sweep Line
 |  |
 | ------- |
@@ -204,6 +207,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2540-minimum-common-value](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2540-minimum-common-value) |
 ## Newton's Method
 |  |
 | ------- |
