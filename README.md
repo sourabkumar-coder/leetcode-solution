@@ -14,6 +14,7 @@
 | [0057-insert-interval](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0057-insert-interval) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0525-contiguous-array) |
@@ -34,6 +35,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0169-majority-element) |
 | [0918-maximum-sum-circular-subarray](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0918-maximum-sum-circular-subarray) |
 ## Dynamic Programming
 |  |
@@ -71,6 +73,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0496-next-greater-element-i) |
@@ -137,6 +140,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0056-merge-intervals) |
+| [0169-majority-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -192,6 +196,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/1189-maximum-number-of-balloons) |
 ## Binary Search
@@ -222,4 +227,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sourabkumar-coder/leetcode-solution/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
